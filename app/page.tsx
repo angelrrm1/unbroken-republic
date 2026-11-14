@@ -1,6 +1,5 @@
 import { getProducts } from "@/services/product.service";
 
-
 export default async function Home() {
   const products = await getProducts();
 
@@ -14,9 +13,15 @@ export default async function Home() {
         Productos encontrados: {products.length}
       </h2>
 
-      <pre>
-        {JSON.stringify(products, null, 2)}
-      </pre>
+      <div>
+        {products.map((product) => (
+          <div key={product.id}>
+            <h2>{product.name}</h2>
+            <p>{product.description}</p>
+            <p>{product.price}€</p>
+          </div>
+        ))}
+      </div>
     </main>
   );
 }
