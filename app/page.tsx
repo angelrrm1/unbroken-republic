@@ -1,27 +1,11 @@
-import { getProducts } from "@/services/product.service";
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
 
-export default async function Home() {
-  const products = await getProducts();
-
+export default function Home() {
   return (
-    <main className="p-8">
-      <h1 className="text-4xl font-bold mb-6">
-        Mi Ecommerce
-      </h1>
-
-      <h2 className="text-xl mb-4">
-        Productos encontrados: {products.length}
-      </h2>
-
-      <div>
-        {products.map((product) => (
-          <div key={product.id}>
-            <h2>{product.name}</h2>
-            <p>{product.description}</p>
-            <p>{product.price}€</p>
-          </div>
-        ))}
-      </div>
-    </main>
+    <>
+      <Navbar />
+      <Hero />
+    </>
   );
 }
