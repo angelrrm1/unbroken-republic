@@ -1,19 +1,36 @@
+import Image from "next/image";
+
 export default function Hero() {
   return (
-    <section className="flex min-h-[700px] items-center justify-center bg-zinc-100">
-      <div className="text-center">
-        <h1 className="mb-8 text-7xl font-black uppercase">
-          Unbroken Republic
-        </h1>
+    <section className="relative">
 
-        <h2 className="mb-10 text-4xl uppercase tracking-widest">
-          Forged For Performance
-        </h2>
+      <Image
+        src="/hero/athletes.png"
+        alt="Unbroken Republic Athletes"
+        width={1920}
+        height={1080}
+        className="w-full h-auto"
+        priority
+      />
 
-        <button className="rounded-lg border border-red-500 px-8 py-4 text-2xl font-bold text-red-500">
-          Shop Now
-        </button>
+      <div className="absolute inset-0 flex items-center">
+        <div className="pl-8 lg:pl-20">
+
+          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
+            FORGED
+          </h1>
+
+          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
+            FOR
+          </h1>
+
+          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
+            PERFORMANCE
+          </h1>
+
+        </div>
       </div>
+
     </section>
   );
 }
