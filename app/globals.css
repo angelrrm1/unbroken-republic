@@ -19,6 +19,7 @@
   }
 }
 
+/* FONT */
 @font-face {
   font-family: "Kontanter";
   src: url("/fonts/Kontanter-Bold.otf") format("truetype");
@@ -26,10 +27,49 @@
   font-style: normal;
 }
 
+/* FONT NAME */
 @layer utilities {
   .font-kontanter {
     font-family: "Kontanter" !important;
   }
+}
+
+@layer utilities {
+
+  /* HERO TITLE */
+  .hero-title {
+    font-family: "Kontanter" !important;
+    font-size: clamp(2rem, 5.5vw, 6rem);
+    line-height: 0.85;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 900;
+  }
+
+  /* HERO BUTTON */
+  .hero-button {
+    font-size: clamp(0.75rem, 1.5vw, 1.5rem);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #8B3A3A;
+    transition: opacity 0.3s ease;
+  }
+
+  .hero-button:hover {
+    opacity: 0.7;
+  }
+
+  /* HERO SUBTITLE */
+.hero-subtitle {
+  font-family: "Kontanter" !important;
+  font-size: clamp(0.75rem, 1.2vw, 1.1rem);
+  line-height: 1.2;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #52525b;
+  white-space: nowrap;
+ }
 }
 
 body {

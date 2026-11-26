@@ -2,31 +2,50 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="relative">
+    <section className="relative min-h-[calc(100svh-80px)] overflow-hidden bg-white">
 
       <Image
-        src="/hero/athletes.png"
+        src="/hero/athletes2.png"
         alt="Unbroken Republic Athletes"
-        width={1920}
-        height={1080}
-        className="w-full h-auto"
+        fill
         priority
+        sizes="100vw"
+        className="
+                      object-contain
+                      object-right
+                      md:object-center
+                      max-md:object-top"
       />
 
-      <div className="absolute inset-0 flex items-center">
-        <div className="pl-8 lg:pl-20">
+      <div className="
+                      absolute
+                      inset-y-0
+                      left-0
+                      flex
+                      items-center
+                      max-md:items-start
+                      max-md:top-8
+                      max-md:bottom-auto
+                      w-[52%]
+                      max-w-[700px]
+                      px-4
+                      sm:px-8
+                      lg:px-16
+      ">
 
-          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
-            FORGED
-          </h1>
+        <div className="w-full">
 
-          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
-            FOR
-          </h1>
+          <h1 className="hero-title">FORGED</h1>
+          <h1 className="hero-title">FOR</h1>
+          <h1 className="hero-title">PERFORMANCE</h1>
 
-          <h1 className="font-kontanter text-black text-5xl lg:text-8xl font-black uppercase">
-            PERFORMANCE
-          </h1>
+          <button className="hero-button mt-8">
+            SHOP THE DROP
+          </button>
+
+          <h2 className="hero-subtitle mt-6">
+            BUILD THROUGH DISCIPLINE
+          </h2>
 
         </div>
       </div>
