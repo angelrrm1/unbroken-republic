@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[calc(100svh-80px)] overflow-hidden bg-white">
+    <section className="relative h-[35vh] md:h-[40vh] lg:h-[calc(70svh-80px)] overflow-hidden bg-white">
 
       <Image
         src="/hero/athletes2.png"
@@ -10,7 +10,7 @@ export default function Hero() {
         fill
         priority
         sizes="100vw"
-        className="
+        className="   fill
                       object-contain
                       object-right
                       md:object-center
@@ -31,6 +31,7 @@ export default function Hero() {
                       px-4
                       sm:px-8
                       lg:px-16
+                      
       ">
 
         <div className="w-full">
@@ -49,7 +50,18 @@ export default function Hero() {
 
         </div>
       </div>
-
+        <div className="
+                        absolute
+                        bottom-0
+                        left-0
+                        h-50
+                        w-full
+                        bg-gradient-to-b
+                        from-transparent
+                        to-black/30
+                        pointer-events-none
+                      "
+        />
     </section>
   );
 }
