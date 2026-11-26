@@ -1,6 +1,6 @@
 export default function Manifesto() {
     return (
-        <section className="mx-auto max-w-7xl px-6 py-32 bg-white">
+        <section className="mx-auto max-w-7xl px-6 py-20 bg-white">
 
             
             <div className="mx-auto max-w-4xl text-center">
