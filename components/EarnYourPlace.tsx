@@ -75,7 +75,7 @@ export default function EarnYourPlace() {
 
                 </div>
 
-                <div className="mt-10 flex justify-center gap-6 flex-wrap">
+                <div className="mt-10 flex flex-wrap justify-center gap-4">
 
                     {gallery.map((_, index) => (
                         <button
