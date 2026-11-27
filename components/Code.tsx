@@ -1,6 +1,6 @@
 export default function Code() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-20 bg-white">
+    <section className="section-container">
 
       <h2 className="font-kontanter text-center text-5xl text-black uppercase">
         THE CODE

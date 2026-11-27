@@ -69,7 +69,7 @@ export default function DropShowcase() {
     const currentDrop = drops[activeDrop];
 
     return (
-        <section className="mx-auto max-w-7xl px-6 py-0">
+        <section className="section-container">
 
             <div className="text-center">
                 <h2 className="font-kontanter text-[clamp(3rem,5vw,5rem)] text-black">

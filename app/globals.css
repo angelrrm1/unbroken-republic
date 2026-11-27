@@ -75,6 +75,29 @@
  }
 }
 
+/* SECTION CONTAINER */
+@layer components {
+  .section-container {
+    margin-top: 20px;
+    width: 100%;
+    padding-inline: 0.75rem;
+    padding-block: 5rem;
+  }
+
+  @media (min-width: 768px) {
+    .section-container {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .section-container {
+      max-width: 80rem;
+      margin-inline: auto;
+    }
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

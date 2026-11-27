@@ -29,7 +29,7 @@ export default function EarnYourPlace() {
     }, []);
 
     return (
-        <section className="mx-auto max-w-7xl px-6 py-20">
+        <section className="section-container">
 
             <div className="text-center">
                 <h2 className="font-kontanter text-[clamp(3rem,5vw,5rem)] text-black">
@@ -54,16 +54,24 @@ export default function EarnYourPlace() {
                         width={900}
                         height={1400}
                         priority
-                        className="h-auto max-w-lg object-contain"
+                        className="
+                                    h-auto
+                                    w-full
+                                    max-w-[280px]
+                                    sm:max-w-[350px]
+                                    md:max-w-[450px]
+                                    lg:max-w-[550px]
+                                    object-contain
+                                  "
                     />
 
-<div className="absolute top-0 left-0 h-20 w-full bg-gradient-to-b from-black/50 to-transparent" />
+                    <div className="absolute top-0 left-0 h-20 w-full bg-gradient-to-b from-black/50 to-transparent" />
 
-<div className="absolute bottom-0 left-0 h-20 w-full bg-gradient-to-t from-black/50 to-transparent" />
+                    <div className="absolute bottom-0 left-0 h-20 w-full bg-gradient-to-t from-black/50 to-transparent" />
 
-<div className="absolute top-0 left-0 h-full w-12 bg-gradient-to-r from-black/50 to-transparent" />
+                    <div className="absolute top-0 left-0 h-full w-12 bg-gradient-to-r from-black/50 to-transparent" />
 
-<div className="absolute top-0 right-0 h-full w-12 bg-gradient-to-l from-black/50 to-transparent" />
+                    <div className="absolute top-0 right-0 h-full w-12 bg-gradient-to-l from-black/50 to-transparent" />
 
                 </div>
 
@@ -74,8 +82,8 @@ export default function EarnYourPlace() {
                             key={index}
                             onClick={() => setActiveImage(index)}
                             className={`font-space-mono uppercase tracking-[0.2em] transition ${activeImage === index
-                                    ? "text-[#8B3A3A]"
-                                    : "text-zinc-500"
+                                ? "text-[#8B3A3A]"
+                                : "text-zinc-500"
                                 }`}
                         >
                             {String(index + 1).padStart(2, "0")}
