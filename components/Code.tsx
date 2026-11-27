@@ -8,7 +8,7 @@ export default function Code() {
 
       <div className="mt-20 grid gap-16 md:grid-cols-3">
 
-        <div>
+        <div className="flex flex-col items-center text-center">
           <h3 className="font-kontanter text-3xl text-black">
             DISCIPLINE
           </h3>
@@ -18,7 +18,7 @@ export default function Code() {
           </p>
         </div>
 
-        <div>
+        <div className="flex flex-col items-center text-center">
           <h3 className="font-kontanter text-3xl text-black">
             CONSISTENCY
           </h3>
@@ -28,7 +28,7 @@ export default function Code() {
           </p>
         </div>
 
-        <div>
+        <div className="flex flex-col items-center text-center">
           <h3 className="font-kontanter text-3xl text-black">
             ACCOUNTABILITY
           </h3>

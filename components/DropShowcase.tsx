@@ -13,7 +13,14 @@ const drops = [
         description: "Built for those who earn it.",
         frontImage: "/products/bright-tee-front.png",
         backImage: "/products/bright-tee-back.png",
-        
+        specs: {
+            color: "White.",
+            weight: "260 Grams.",
+            composition: "100% Cotton.",
+            fit: "Oversized Fit.",
+            feel: "Heavyweight, soft-touch fabric.",
+        },
+
     },
 
     {
@@ -24,6 +31,13 @@ const drops = [
         description: "Forged through discipline.",
         frontImage: "/products/dimness-tee-front.png",
         backImage: "/products/dimness-tee-back.png",
+        specs: {
+            color: "Black.",
+            weight: "260 Grams.",
+            composition: "100% Cotton.",
+            fit: "Oversized Fit.",
+            feel: "Heavyweight, soft-touch fabric.",
+        },
     },
 
     {
@@ -34,6 +48,13 @@ const drops = [
         description: "The uniform doesn't define you.",
         frontImage: "/products/republic-drawers-front.png",
         backImage: "/products/republic-drawers-back.png",
+        specs: {
+            color: "Black.",
+            weight: "260 Grams.",
+            composition: "20% Cotton. + 80% Polyester.",
+            fit: "Athletic Fit / 2-in-1 Liner.",
+            feel: "Lightweight, breathable stretch fabric.",
+        },
     },
 ];
 
@@ -43,10 +64,12 @@ export default function DropShowcase() {
 
     const [showBack, setShowBack] = useState(false);
 
+    const [showSpecs, setShowSpecs] = useState(false);
+
     const currentDrop = drops[activeDrop];
 
     return (
-        <section className="mx-auto max-w-7xl px-6 py-20">
+        <section className="mx-auto max-w-7xl px-6 py-0">
 
             <div className="text-center">
                 <h2 className="font-kontanter text-[clamp(3rem,5vw,5rem)] text-black">
@@ -107,21 +130,95 @@ export default function DropShowcase() {
                     <h3 className="font-kontanter mt-0 text-[clamp(2.5rem,4vw,4rem)] text-black">
                         {currentDrop.name}
                     </h3>
-
-                    <p className="font-space-mono mt-15 text-xl text-zinc-800">
-                        {currentDrop.description}
-                    </p>
-
-                    <p className="mt-8 text-3xl font-bold text-zinc-900">
-                        {currentDrop.price}
-                    </p>
-
-                    <Link
-                        href="#"
-                        className="hero-button mt-10 inline-block"
+                    <button
+                        onClick={() => setShowSpecs(!showSpecs)}
+                        className="
+                                    mt-3
+                                    font-space-mono
+                                    text-sm
+                                    uppercase
+                                    tracking-[0.2em]
+                                    text-[#8B3A3A]
+                                  "
                     >
-                        SHOP THE DROP
-                    </Link>
+                        {showSpecs
+                            ? "SHOW PRODUCT"
+                            : "TECHNICAL SHEET"}
+                    </button>
+                    {!showSpecs ? (
+                        <>
+                            <p className="font-space-mono mt-15 text-xl text-zinc-800">
+                                {currentDrop.description}
+                            </p>
+
+                            <p className="mt-8 text-3xl font-bold text-zinc-900">
+                                {currentDrop.price}
+                            </p>
+
+                            <Link
+                                href="#"
+                                className="hero-button mt-10 inline-block"
+                            >
+                                SHOP THE DROP
+                            </Link>
+                        </>
+                    ) : (
+                        <>
+                            <div className="mt-10 space-y-4">
+
+                                <div>
+                                    <p className="font-space-mono text-[#8B3A3A]">
+                                        Color
+                                    </p>
+
+                                    <p className="font-space-mono text-zinc-800">
+                                        {currentDrop.specs?.color}
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <h3 className="font-space-mono text-[#8B3A3A]">
+                                        Composition
+                                    </h3>
+
+                                    <h3 className="font-space-mono text-zinc-800">
+                                        {currentDrop.specs?.composition}
+                                    </h3>
+                                </div>
+
+                                <div>
+                                    <h3 className="font-space-mono text-[#8B3A3A]">
+                                        Weight
+                                    </h3>
+
+                                    <h3 className="font-space-mono text-zinc-800">
+                                        {currentDrop.specs?.weight}
+                                    </h3>
+                                </div>
+
+                                <div>
+                                    <h3 className="font-space-mono text-[#8B3A3A]">
+                                        Fit
+                                    </h3>
+
+                                    <h3 className="font-space-mono text-zinc-800">
+                                        {currentDrop.specs?.fit}
+                                    </h3>
+                                </div>
+
+                                <div>
+                                    <h3 className="font-space-mono text-[#8B3A3A]">
+                                        Feel
+                                    </h3>
+
+                                    <h3 className="font-space-mono text-zinc-800">
+                                        {currentDrop.specs?.feel}
+                                    </h3>
+                                </div>
+
+                            </div>
+                        </>
+                    )}
 
                     <div className="mt-12 flex gap-8">
 
@@ -131,6 +228,7 @@ export default function DropShowcase() {
                                 onClick={() => {
                                     setActiveDrop(index);
                                     setShowBack(false);
+                                    setShowSpecs(false);
                                 }}
                                 className={`font-space-mono uppercase tracking-[0.2em] transition ${activeDrop === index
                                     ? "text-[#8B3A3A]"
